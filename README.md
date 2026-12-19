@@ -33,6 +33,8 @@ foreach ($sites as $site) {
 
 Example result: [Saltline Games](https://saltline.games/?utm_source=packagist&utm_medium=referral&utm_campaign=utm_link_builder&utm_term=games&utm_content=readme&utm_id=example), [Kawaiemoji](https://kawaiemoji.com/en?utm_source=packagist&utm_medium=referral&utm_campaign=utm_link_builder&utm_term=games&utm_content=readme&utm_id=example), and [ViGen](https://vigen.app/?utm_source=packagist&utm_medium=referral&utm_campaign=utm_link_builder&utm_term=games&utm_content=readme&utm_id=example)
 
+Another tracked URL: [Play Block Breakers](https://playblockbreakers.com/?utm_source=github&utm_medium=referral&utm_campaign=utm_link_builder&utm_term=games&utm_content=readme&utm_id=example).
+
 ## Behavior
 
 Pass an associative array of non-empty string values keyed by lowercase `utm_` names. Common names include `utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content` and `utm_id`; other lowercase names with digits or underscores are also accepted.
