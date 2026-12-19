@@ -38,3 +38,5 @@ Example result: [Saltline Games](https://saltline.games/?utm_source=packagist&ut
 Pass an associative array of non-empty string values keyed by lowercase `utm_` names. Common names include `utm_source`, `utm_medium`, `utm_campaign`, `utm_term`, `utm_content` and `utm_id`; other lowercase names with digits or underscores are also accepted.
 
 Existing occurrences of supplied UTM keys are replaced. Other query entries keep their original encoding and order, and the fragment stays at the end. An empty parameter array returns the original URL. Invalid URLs or parameter names and values raise `InvalidArgumentException`.
+
+Another tracked URL example: [Play Block Breakers](https://playblockbreakers.com/?utm_source=readthedocs&utm_medium=referral).
